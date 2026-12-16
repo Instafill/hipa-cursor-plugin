@@ -1,0 +1,13 @@
+{
+  "name": "hipa-clinical-trials",
+  "version": "1.0.0",
+  "description": "Find recruiting US clinical trials by city, condition, phase and patient eligibility, from the ClinicalTrials.gov registry. Not medical advice.",
+  "author": {
+    "name": "Hipa.ai",
+    "email": "oleksandr@hipa.ai"
+  },
+  "homepage": "https://hipa.ai",
+  "repository": "https://github.com/Instafill/hipa-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png"
+}

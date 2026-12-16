@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "hipa-clinical-trials": {
+      "url": "https://hipa.ai/api/mcp/mcp"
+    }
+  }
+}
